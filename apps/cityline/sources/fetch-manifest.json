@@ -1,0 +1,62 @@
+[
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:00.5217127Z",
+    "file": "wp-json-wp-v2-types.txt",
+    "url": "https://cityline.az/wp-json/wp/v2/types"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:04.0610295Z",
+    "file": "wp-json-wp-v2-pages-per-page-100.txt",
+    "url": "https://cityline.az/wp-json/wp/v2/pages?per_page=100"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:05.2044481Z",
+    "file": "wp-json-wp-v2-posts-per-page-100.txt",
+    "url": "https://cityline.az/wp-json/wp/v2/posts?per_page=100"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:06.5847838Z",
+    "file": "robots-txt.txt",
+    "url": "https://cityline.az/robots.txt"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:07.3463802Z",
+    "file": "wp-sitemap-xml.txt",
+    "url": "https://cityline.az/wp-sitemap.xml"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:09.7840172Z",
+    "file": "tarifler.txt",
+    "url": "https://cityline.az/tarifler/"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:11.4601901Z",
+    "file": "xidmetler.txt",
+    "url": "https://cityline.az/xidmetler/"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:13.8935926Z",
+    "file": "about-us.txt",
+    "url": "https://cityline.az/about-us/"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:15.6843782Z",
+    "file": "elaqe.txt",
+    "url": "https://cityline.az/elaqe/"
+  },
+  {
+    "status": 200,
+    "fetchedAt": "2026-10-17T14:59:17.7273590Z",
+    "file": "coverage-area.txt",
+    "url": "https://cityline.az/coverage-area/"
+  }
+]

@@ -1,0 +1,260 @@
+{
+  "id": 2639,
+  "date": "2026-09-22T05:07:49",
+  "date_gmt": "2026-09-22T05:07:49",
+  "guid": {
+    "rendered": "https://cityline.az/wp-content/uploads/2026/09/01.jpg.jpeg"
+  },
+  "modified": "2026-09-22T05:07:49",
+  "modified_gmt": "2026-09-22T05:07:49",
+  "slug": "_01-jpg",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://cityline.az/tarif/smart-home/attachment/_01-jpg/",
+  "title": {
+    "rendered": "_01.jpg"
+  },
+  "author": 2,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "_acf_changed": false
+  },
+  "class_list": [
+    "post-2639",
+    "attachment",
+    "type-attachment",
+    "status-inherit",
+    "hentry"
+  ],
+  "acf": [],
+  "description": {
+    "rendered": "<p class=\"attachment\"><a href='https://cityline.az/wp-content/uploads/2026/09/01.jpg-scaled.jpeg'><img decoding=\"async\" width=\"300\" height=\"86\" src=\"https://cityline.az/wp-content/uploads/2026/09/01.jpg-300x86.jpeg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://cityline.az/wp-content/uploads/2026/09/01.jpg-300x86.jpeg 300w, https://cityline.az/wp-content/uploads/2026/09/01.jpg-1024x295.jpeg 1024w, https://cityline.az/wp-content/uploads/2026/09/01.jpg-768x221.jpeg 768w, https://cityline.az/wp-content/uploads/2026/09/01.jpg-1536x443.jpeg 1536w, https://cityline.az/wp-content/uploads/2026/09/01.jpg-2048x590.jpeg 2048w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+    "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+    "width": 2560,
+    "height": 738,
+    "file": "2026/09/01.jpg-scaled.jpeg",
+    "filesize": 157808,
+    "sizes": {
+      "medium": {
+        "file": "01.jpg-300x86.jpeg",
+        "width": 300,
+        "height": 86,
+        "filesize": 6060,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-300x86.jpeg"
+      },
+      "large": {
+        "file": "01.jpg-1024x295.jpeg",
+        "width": 1024,
+        "height": 295,
+        "filesize": 40477,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1024x295.jpeg"
+      },
+      "thumbnail": {
+        "file": "01.jpg-150x150.jpeg",
+        "width": 150,
+        "height": 150,
+        "filesize": 5106,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-150x150.jpeg"
+      },
+      "medium_large": {
+        "file": "01.jpg-768x221.jpeg",
+        "width": 768,
+        "height": 221,
+        "filesize": 26272,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-768x221.jpeg"
+      },
+      "1536x1536": {
+        "file": "01.jpg-1536x443.jpeg",
+        "width": 1536,
+        "height": 443,
+        "filesize": 74869,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1536x443.jpeg"
+      },
+      "2048x2048": {
+        "file": "01.jpg-2048x590.jpeg",
+        "width": 2048,
+        "height": 590,
+        "filesize": 113321,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-2048x590.jpeg"
+      },
+      "norflo_service_single_thumb": {
+        "file": "01.jpg-1490x800.jpeg",
+        "width": 1490,
+        "height": 800,
+        "filesize": 104149,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1490x800.jpeg"
+      },
+      "norflo_service_post": {
+        "file": "01.jpg-1920x820.jpeg",
+        "width": 1920,
+        "height": 820,
+        "filesize": 142483,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1920x820.jpeg"
+      },
+      "norflo_el_service_1130x600": {
+        "file": "01.jpg-1130x600.jpeg",
+        "width": 1130,
+        "height": 600,
+        "filesize": 70023,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1130x600.jpeg"
+      },
+      "norflo_project_post": {
+        "file": "01.jpg-1249x906.jpeg",
+        "width": 1249,
+        "height": 906,
+        "filesize": 98727,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1249x906.jpeg"
+      },
+      "norflo_banner_1300x540": {
+        "file": "01.jpg-1300x540.jpeg",
+        "width": 1300,
+        "height": 540,
+        "filesize": 80979,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1300x540.jpeg"
+      },
+      "norflo_post": {
+        "file": "01.jpg-918x906.jpeg",
+        "width": 918,
+        "height": 906,
+        "filesize": 80470,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-918x906.jpeg"
+      },
+      "norflo_post_1908x1020": {
+        "file": "01.jpg-1908x906.jpeg",
+        "width": 1908,
+        "height": 906,
+        "filesize": 151851,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1908x906.jpeg"
+      },
+      "norflo_product_post": {
+        "file": "01.jpg-918x906.jpeg",
+        "width": 918,
+        "height": 906,
+        "filesize": 80470,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-918x906.jpeg"
+      },
+      "norflo_availability_img": {
+        "file": "01.jpg-797x762.jpeg",
+        "width": 797,
+        "height": 762,
+        "filesize": 60338,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-797x762.jpeg"
+      },
+      "norflo_mov_img": {
+        "file": "01.jpg-490x720.jpeg",
+        "width": 490,
+        "height": 720,
+        "filesize": 44182,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-490x720.jpeg"
+      },
+      "norflo_mov_img_555x1020": {
+        "file": "01.jpg-555x840.jpeg",
+        "width": 555,
+        "height": 840,
+        "filesize": 53803,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-555x840.jpeg"
+      },
+      "norflo_mov_large_thumb": {
+        "file": "01.jpg-1920x906.jpeg",
+        "width": 1920,
+        "height": 906,
+        "filesize": 153021,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1920x906.jpeg"
+      },
+      "norflo_mov__single_thumb": {
+        "file": "01.jpg-1260x640.jpeg",
+        "width": 1260,
+        "height": 640,
+        "filesize": 81308,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-1260x640.jpeg"
+      },
+      "full": {
+        "file": "01.jpg-scaled.jpeg",
+        "width": 2560,
+        "height": 738,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-scaled.jpeg"
+      }
+    },
+    "image_meta": {
+      "aperture": "0",
+      "credit": "",
+      "camera": "",
+      "caption": "",
+      "created_timestamp": "0",
+      "copyright": "",
+      "focal_length": "0",
+      "iso": "0",
+      "shutter_speed": "0",
+      "title": "",
+      "orientation": "0",
+      "keywords": []
+    },
+    "original_image": "01.jpg.jpeg"
+  },
+  "post": 2638,
+  "source_url": "https://cityline.az/wp-content/uploads/2026/09/01.jpg-scaled.jpeg",
+  "_links": {
+    "self": [
+      {
+        "href": "https://cityline.az/wp-json/wp/v2/media/2639",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://cityline.az/wp-json/wp/v2/media"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://cityline.az/wp-json/wp/v2/types/attachment"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://cityline.az/wp-json/wp/v2/users/2"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://cityline.az/wp-json/wp/v2/comments?post=2639"
+      }
+    ]
+  }
+}

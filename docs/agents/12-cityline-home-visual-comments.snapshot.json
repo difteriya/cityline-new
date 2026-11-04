@@ -1,0 +1,27 @@
+{
+  "kind": "working-tree-sha256",
+  "generatedAt": "2026-10-17T23:02:26.685Z",
+  "node": "v24.15.0",
+  "files": [
+    {
+      "path": "PROJECT.md",
+      "sha256": "1ab6ba9ba06c566946a7087ff5b3b3bb7cc31e2b5e11ec771b47fd19f1938e8a"
+    },
+    {
+      "path": "docs/agents/12-cityline-home-visual-comments.md",
+      "sha256": "819c4b96ab22fb28c173b63c7169456db906c75efcf9846b61a1d77f94a47300"
+    },
+    {
+      "path": "apps/cityline/FRONTEND-CONTEXT.md",
+      "sha256": "4b195408083d823b9ac380bca2a27efb506f95a982b92bba042868183e7944ee"
+    },
+    {
+      "path": "apps/cityline/SOURCE-SNAPSHOT.json",
+      "sha256": "f3e161567c490cabd477c1cb546c34406a86023ed8edba4b57f97f1e8ebb1684"
+    },
+    {
+      "path": "apps/cityline/SOURCE-PROVENANCE.json",
+      "sha256": "0979ee9f7ced33c33aaa60ea720894d8048849104a2990d6fbec1c52f629c790"
+    }
+  ]
+}

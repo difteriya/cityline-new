@@ -1,0 +1,31 @@
+# Tarif əlavə seçimləri və lent şrifti
+
+updatedAt:2026-10-18 · owner:Cityline · Tamamlandı — Cityline yerli qəbul PASS, production deyil. Aşağıdakı WIP hissələr tarixçədir; yekun nəticə sondadır.
+
+İnsan tələbi: hərəkətli lentin font-size dəyişsin və CMS-dən yeni tarif toggle-ları yaradılsın. Cityline marquee34px/≤600px24px; əvvəlki42/28 dəyişir, margin64/40 saxlanır. Tarif əlavələri Cityline biznes moduludur, generic nüvəyə ISP qaydası getmir. Mövcud ContentDefinition/money/reference multiselect/create/publish infrastrukturu istifadə edilir.
+
+Yerli source: yeni cityline.tariff-option növü (CMS: Tarif əlavə seçimləri), title AZ/RU/EN, amountMinor aylıq əlavə, tarifIds əvəzinə faktiki wire `tariffIds` UUID[] required1..100/dedup. İnternet base ID seçilibsə TV açıq olanda da tətbiq edilir; yalnız TV variant ID seçilirsə həmin variant aktiv olduqda görünür. Hər option ayrıca draft/published/unpublished lifecycle; hardcoded sample qiymətlər runtime default deyil. Yeni müştəri seçimləri avtomatik checked olmur.
+
+tariff-addons.ts validator/projection/applicability/exact BigInt quote; TariffCards hər plan üçün ayrı option state, mövcud TV bundle + seçilmiş published/applied əlavələri toplayır; müqayisə də eyni quote-u göstərir. Naməlum/unpublished/inapplicable IDs qiymətə daxil edilmir, duplikat seçim bir dəfə sayılır. Composition və cms-preview yalnız öz published entries-dən option projection alır. Schema/SQL/dependency artmayıb;0.1.6 saxlanır, generic create bug üçün0.1.7 gözlənilir.
+
+İndiki yoxlamalar: TypeScript PASS,42 unit/SSR PASS (3 yeni validator/money/combination/withdrawal testi), CMS host və Next production build PASS. Generic warnings əvvəlki kimidir. Real CMS create ilkdraftı saxladı, sonra /new→ID route-da title.az undefined generic error verdi. DifCMS sahibinin diaqnozu useResource əvvəlki entry-types cavabını yeni key altında bir render qaytarır; düzəliş sahib sessiyada icradadır. Köhnə generic surətdə workaround yoxdur.
+
+Sınaq draft ID9004410c-00f4-4af0-94dd-6f38b0c37357 (Sınaq—Router,2.50AZN, Internet200/300); public options0. Duplicate yaratma. Məqsəd real UI create→save draft public unchanged→publish→multiple independent toggles+TV+comparison→edit price→unpublish acceptance, sonra trialları yayımda saxlamamaqdır. Bu hələ NOT RUN/PENDING-dir, hazır capability deyil.
+
+API15180 graceful stop; qapalı DB backup apps/cityline/.cache/tariff-addons/database-before-20261018030620 tamamlandı. API98648 mövcudeyniDB ilə yeni definitions-dan başladı, SQL/bootstrap/migrate yoxdur. Media dəyişməyib. Yeni generic release qəbulunda ayrıca qapalıbackup tələb olunur. CMS81738/Next21063 restart edilməyib. İndiyə qədər GitHub/production yoxdur.
+
+Cari real qəbul (0.1.6 existing-entry route, generic create hələ açıq): ilk sample CMS publish PASS; public200/300-də görünür,1000-də yoxdur.20025→27.5 (addon2.50)→32.5 (TV+addon), müqayisə32.5; digər planlar30/45 qalır. CMS addon2.50→2.75 draftsave public250qəpik saxladı; publishdən sonra TV+addon32.75 PASS. Public Composition textLocale=displayLocale verir ki RU/EN AZfallback ilə eyni mətn mənbəyi qalsın; CMS preview seçilmiş dil istifadə edir. Yeni test:tariff-options HTTP1 test/4invalidPOST422, heçbir entry yaradılmır, PASS.
+
+İndiki trial9004410c... published-dir, yalnız yerli qəbul üçün; finalda unpublish tələb olunur. İstifadəçi tab9-da başqa CMS bölmələrinə keçdiyi üçün normal QA ayrıca hidden11 CMS və12 public tablara alındı; yeni təhlükəsizlik blokunu keçmək cəhdi deyil. Generic ownerə başqa host/tabda regression etməsi bildirildi. Rootdakı son code0.1.7 guardedupgrade wrapper hazırlayıb, hələoperator/paket gəlməyib, runedilməyib.
+
+İdarəetmə nəzərdə tutulan yol: Kontent → Tarif əlavə seçimləri → Yeni kontent; AZ/RU/EN başlıq, slug, aylıq əlavə, Aid olduğu tariflər multiselect; bir neçə üçünCtrl/⌘. Əvvəl save, sonra publish; gizlətmək üçün Yayımdan çıxar. İnternet tarifinə bağlanan əlavə TVvariantı ilə də işləyir; TVvariantına bağlanan yalnız TV seçiləndə görünür. Triallar nümunədir, təsdiqlənmiş real Cityline xidməti/qiyməti deyil.
+
+## Yekun qəbul0.1.7
+
+Dörd0.1.7 SHA256/SRI vendor/difcms/0.1.7/release.json ilə PASS. Qapalı DB+uploads backup stamp20261018031757; explicit operator0.1.6→0.1.7 changed:true/ready:true, SQL eyni3 migration. Root/app offline exact paketlər, yeni üçüncü tərəf dependency yoxdur. Generic owner41 deyil40admin test/source PASS,7 packaged consumer və operator PASS (fresh.6-origin upgrade, ayrıca empty.7 npm ci deyil).
+
+Yeni CMS create axını real ikinci record722a9973-a21c-4db3-8a2e-a5b1adc5eff9 (Sınaq—StatikIP,1.25AZN,Internet200) ilə PASS: yeni form→save→ID/detail xətasız açıldı→publish. İki əlavə+TV200=30+2.75+1.25=34AZN; ayrıca300addon=32.75,1000=45, müqayisə34. İkinci sonra birinci UI-dən unpublish edildi, iki trial qaralamada saxlanır; heçbiri təsdiqlənmiş biznes xidməti deyil. Son fresh public3yalnızTVswitch/25-30-45, original31 exactbaseline PASS. İlk .7 reload-dan dərhal sonra checkbox click hydration-dan əvvəl state itirdi; fresh DOM/state ilə clienthazır olanda normalcheckboxlar işlədilər, qiymət bug-u deyil.
+
+Yekun42unit/SSR+15HTTP(9pageSEO+4media+1CSS+1addon)=57PASS, TS və CMSbuild PASS. .7 ilkin Nextbuild PASS, son təkrarlanan build-in terminal nəticəsi turn interruption-da itdi; son0.1.8 təhvili təkrarbuild ilə bunu əvəz edəcək. CMSbuild191module/729.79kB/gzip220.74. Desktop1280font34px/nooverflow; mobile390font24/margin40/nooverflow PASS. Sübut .cache/screenshots/cityline-tariff-custom-toggles.png (sınaq34AZN), cityline-tariff-option-admin.png və cityline-marquee-font-24.png. Müvəqqəti11/12/13 QA tabları bağlanıb, viewport reset; insanın8/9 tablarına toxunulmadı. Giriş lazım olanda yerli mövcudhesab istifadə edildi, credential çıxışa/sənədə yazılmadı.
+
+Sirlər/.cache/.data/DB snapshot-a daxil edilmir. Source provenance apps/cityline/SOURCE-SNAPSHOT.json və yekun admin0.1.8 kontekst snapshot-unda qeyd ediləcək. Rollback: content üçün yalnız trial record unpublish; qiymət əsaslarına toxunulmayıb. Package rollback üçün writer-ləri dayandırıb uyğun source/lock/paket və qapalı backup-u birlikdə bərpa et; metadata əl ilə azaldılmır. Başqa şəxsin sonrakı data dəyişikliklərini itirmə. ProductionPG/HTTPS/deploy/independentQA NOT RUN. Yeni admin0.1.8 ayrıca insan tələbi ilə sonradan tətbiq edilir, bu toggle işinin .7 qəbulunu ləğv etmir.

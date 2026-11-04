@@ -1,0 +1,17 @@
+.cache/
+.data/
+node_modules/
+dist/
+.next/
+.next-build/
+preview-dist/
+.npm-cache/
+coverage/
+test-results/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+.test-access.json
+*.tsbuildinfo

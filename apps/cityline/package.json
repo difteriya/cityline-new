@@ -1,0 +1,36 @@
+{
+  "name": "@cityline/public-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "next dev --webpack --hostname 127.0.0.1 --port 5473",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1 --port 5473",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import ./test/register.mjs --test --test-isolation=none test/*.test.ts",
+    "format": "prettier --write src ../../modules/cityline test",
+    "test:http": "node --test --test-isolation=none test/http.test.mjs",
+    "licenses": "node scripts/inventory.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
+    "migrate:source": "node scripts/migrate.mjs",
+    "test:media": "node --test --test-isolation=none test/media-http.test.mjs",
+    "test:css": "node --test --test-isolation=none test/module-css-http.test.mjs",
+    "test:tariff-options": "node --test --test-isolation=none test/tariff-addons-http.test.mjs"
+  },
+  "dependencies": {
+    "@difcms/page-renderer": "file:../../vendor/difcms/0.1.8/difcms-page-renderer-0.1.8.tgz",
+    "next": "16.4.2",
+    "next-intl": "4.14.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "prettier": "3.9.10",
+    "typescript": "7.0.2"
+  }
+}

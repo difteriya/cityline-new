@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+const [draftAmount,publicAmount]=process.argv.slice(2);
+if(!/^\d+$/.test(draftAmount??'')||!/^\d+$/.test(publicAmount??''))throw Error('Expected minor-unit amounts required');
+const base='http://127.0.0.1:4201/api/v1',origin='http://127.0.0.1:5274',id='00000007-0000-4000-8000-000000000004';
+const access=JSON.parse(await readFile(new URL('../../cms-api/.cache/cityline/access.json',import.meta.url),'utf8'));
+const login=await fetch(base+'/auth/sign-in/email',{method:'POST',headers:{origin,'content-type':'application/json'},body:JSON.stringify(access.owner)});
+assert.equal(login.status,200);
+const cookie=login.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ');
+const draft=await fetch(base+'/entries/'+id,{headers:{origin,cookie}}).then(r=>r.json());
+const published=await fetch(base+'/public/entries?typeKey=cityline.tariff').then(r=>r.json());
+assert.equal(draft.payload.amountMinor,draftAmount);
+assert.equal(draft.payload.uploadMbps,null);
+assert.equal(published.items.find(e=>e.id===id).payload.amountMinor,publicAmount);
+assert.equal(published.items.find(e=>e.id.endsWith('000000000001')).payload.amountMinor,'2500');
+console.log(`CMS saved=${draftAmount}; public=${publicAmount}; unknown upload preserved; independent internet price=2500: PASS`);

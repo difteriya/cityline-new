@@ -1,0 +1,31 @@
+{
+  "name": "@cityline/cms-host",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:cms-api": "tsx modules/cityline/dev-server.ts",
+    "dev:cms-admin": "vite --config apps/cityline-cms/vite.config.ts",
+    "build:cms-admin": "vite build --config apps/cityline-cms/vite.config.ts"
+  },
+  "dependencies": {
+    "@difcms/cms-admin": "file:vendor/difcms/0.1.8/difcms-cms-admin-0.1.8.tgz",
+    "@difcms/cms-api": "file:vendor/difcms/0.1.8/difcms-cms-api-0.1.8.tgz",
+    "@difcms/page-builder": "file:vendor/difcms/0.1.8/difcms-page-builder-0.1.8.tgz",
+    "@difcms/page-renderer": "file:vendor/difcms/0.1.8/difcms-page-renderer-0.1.8.tgz",
+    "@electric-sql/pglite": "0.5.10",
+    "drizzle-orm": "0.45.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.4"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.3.4"
+  },
+  "license": "UNLICENSED"
+}

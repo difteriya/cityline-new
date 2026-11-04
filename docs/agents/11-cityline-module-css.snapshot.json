@@ -1,0 +1,47 @@
+{
+  "kind": "working-tree-sha256",
+  "generatedAt": "2026-10-17T22:20:09.989Z",
+  "node": "v24.15.0",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "9d232f1204a860e31f51638a839f198e5c513dceb4a7674fc756515048d4f633"
+    },
+    {
+      "path": "PROJECT.md",
+      "sha256": "edbae2152f94085319e166da39234e9997368fb5dd0796492226d8947099b00f"
+    },
+    {
+      "path": "package.json",
+      "sha256": "8918b9a032d11703b877be2c19c3ae7665f983707452701e882a4d86ba694b2e"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "9c4685fbec716f7123c44807e6391d7ce414a2e26d426180090722e2e7f35b5b"
+    },
+    {
+      "path": "LICENSE-INVENTORY.json",
+      "sha256": "951505680a2d6e152b28c9a69e9071deb8b88b1db1f649a8ada3fc2f4a438117"
+    },
+    {
+      "path": "docs/agents/11-cityline-module-css.md",
+      "sha256": "d503d6a0edf2730e01a4edee6e11381b5927a499088d8ac795af17516356b270"
+    },
+    {
+      "path": "apps/cityline/SOURCE-SNAPSHOT.json",
+      "sha256": "5a5802395d2e8b82f0b9c31a1c6b4ae4e91842a186785a666781121392ac3e2e"
+    },
+    {
+      "path": "apps/cityline/SOURCE-PROVENANCE.json",
+      "sha256": "0979ee9f7ced33c33aaa60ea720894d8048849104a2990d6fbec1c52f629c790"
+    },
+    {
+      "path": "apps/cityline/FRONTEND-CONTEXT.md",
+      "sha256": "b48e1daaff8e969672d1d4d11cda3a64dd20cc8b6fdf02232123c3132f06532d"
+    },
+    {
+      "path": "vendor/difcms/0.1.6/release.json",
+      "sha256": "1d23defadaa5dbb61e0a73488d5b58ec080190a06b831a9f2c860150a8df7b4d"
+    }
+  ]
+}

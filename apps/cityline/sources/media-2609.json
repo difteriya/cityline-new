@@ -1,0 +1,211 @@
+{
+  "id": 2610,
+  "date": "2026-09-14T06:39:43",
+  "date_gmt": "2026-09-14T06:39:43",
+  "guid": {
+    "rendered": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1.jpeg"
+  },
+  "modified": "2026-09-14T06:39:43",
+  "modified_gmt": "2026-09-14T06:39:43",
+  "slug": "qayqi-xetti-jpg-1",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://cityline.az/tarif/qaygi-x%c9%99tti/attachment/qayqi-xetti-jpg-1/",
+  "title": {
+    "rendered": "qayqi xetti.jpg (1)"
+  },
+  "author": 2,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+    "_acf_changed": false
+  },
+  "class_list": [
+    "post-2610",
+    "attachment",
+    "type-attachment",
+    "status-inherit",
+    "hentry"
+  ],
+  "acf": [],
+  "description": {
+    "rendered": "<p class=\"attachment\"><a href='https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1.jpeg'><img decoding=\"async\" width=\"300\" height=\"86\" src=\"https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-300x86.jpeg\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-300x86.jpeg 300w, https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-1024x293.jpeg 1024w, https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-768x219.jpeg 768w, https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1.jpeg 1400w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></a></p>\n"
+  },
+  "caption": {
+    "rendered": ""
+  },
+  "alt_text": "",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+    "width": 1400,
+    "height": 400,
+    "file": "2026/09/qayqi-xetti.jpg-1.jpeg",
+    "filesize": 316740,
+    "sizes": {
+      "medium": {
+        "file": "qayqi-xetti.jpg-1-300x86.jpeg",
+        "width": 300,
+        "height": 86,
+        "filesize": 20534,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-300x86.jpeg"
+      },
+      "large": {
+        "file": "qayqi-xetti.jpg-1-1024x293.jpeg",
+        "width": 1024,
+        "height": 293,
+        "filesize": 69276,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-1024x293.jpeg"
+      },
+      "thumbnail": {
+        "file": "qayqi-xetti.jpg-1-150x150.jpeg",
+        "width": 150,
+        "height": 150,
+        "filesize": 17059,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-150x150.jpeg"
+      },
+      "medium_large": {
+        "file": "qayqi-xetti.jpg-1-768x219.jpeg",
+        "width": 768,
+        "height": 219,
+        "filesize": 48737,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-768x219.jpeg"
+      },
+      "norflo_el_service_1130x600": {
+        "file": "qayqi-xetti.jpg-1-1130x400.jpeg",
+        "width": 1130,
+        "height": 400,
+        "filesize": 101819,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-1130x400.jpeg"
+      },
+      "norflo_project_post": {
+        "file": "qayqi-xetti.jpg-1-1249x400.jpeg",
+        "width": 1249,
+        "height": 400,
+        "filesize": 109464,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-1249x400.jpeg"
+      },
+      "norflo_banner_1300x540": {
+        "file": "qayqi-xetti.jpg-1-1300x400.jpeg",
+        "width": 1300,
+        "height": 400,
+        "filesize": 111312,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-1300x400.jpeg"
+      },
+      "norflo_post": {
+        "file": "qayqi-xetti.jpg-1-918x400.jpeg",
+        "width": 918,
+        "height": 400,
+        "filesize": 83441,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-918x400.jpeg"
+      },
+      "norflo_product_post": {
+        "file": "qayqi-xetti.jpg-1-918x400.jpeg",
+        "width": 918,
+        "height": 400,
+        "filesize": 83441,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-918x400.jpeg"
+      },
+      "norflo_availability_img": {
+        "file": "qayqi-xetti.jpg-1-797x400.jpeg",
+        "width": 797,
+        "height": 400,
+        "filesize": 74116,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-797x400.jpeg"
+      },
+      "norflo_mov_img": {
+        "file": "qayqi-xetti.jpg-1-490x400.jpeg",
+        "width": 490,
+        "height": 400,
+        "filesize": 44775,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-490x400.jpeg"
+      },
+      "norflo_mov_img_555x1020": {
+        "file": "qayqi-xetti.jpg-1-555x400.jpeg",
+        "width": 555,
+        "height": 400,
+        "filesize": 50710,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-555x400.jpeg"
+      },
+      "norflo_mov__single_thumb": {
+        "file": "qayqi-xetti.jpg-1-1260x400.jpeg",
+        "width": 1260,
+        "height": 400,
+        "filesize": 110074,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1-1260x400.jpeg"
+      },
+      "full": {
+        "file": "qayqi-xetti.jpg-1.jpeg",
+        "width": 1400,
+        "height": 400,
+        "mime_type": "image/jpeg",
+        "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1.jpeg"
+      }
+    },
+    "image_meta": {
+      "aperture": "0",
+      "credit": "",
+      "camera": "",
+      "caption": "",
+      "created_timestamp": "0",
+      "copyright": "",
+      "focal_length": "0",
+      "iso": "0",
+      "shutter_speed": "0",
+      "title": "",
+      "orientation": "1",
+      "keywords": []
+    }
+  },
+  "post": 2609,
+  "source_url": "https://cityline.az/wp-content/uploads/2026/09/qayqi-xetti.jpg-1.jpeg",
+  "_links": {
+    "self": [
+      {
+        "href": "https://cityline.az/wp-json/wp/v2/media/2610",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://cityline.az/wp-json/wp/v2/media"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://cityline.az/wp-json/wp/v2/types/attachment"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "https://cityline.az/wp-json/wp/v2/users/2"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "https://cityline.az/wp-json/wp/v2/comments?post=2610"
+      }
+    ]
+  }
+}

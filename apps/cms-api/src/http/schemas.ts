@@ -1,0 +1,11 @@
+import { z } from 'zod';
+export const id = z.string().uuid();
+export const name = z.string().trim().min(1).max(160);
+export const email = z.email().max(254).transform(v => v.trim().toLowerCase());
+export const password = z.string().min(12).max(128);
+export const adminCreate = z.object({ name, email, password }).strict();
+export const adminUpdate = z.object({ name: name.optional(), active: z.boolean().optional() }).strict().refine(v => Object.keys(v).length > 0);
+const locales = z.array(z.enum(['az','ru','en'])).min(1).max(3).refine(v => v.includes('az') && new Set(v).size === v.length);
+export const settingsUpdate = z.object({ siteName: name.optional(), defaultLocale: z.literal('az').optional(), enabledLocales: locales.optional(), adminLocale: z.literal('az').optional() }).strict().refine(v => Object.keys(v).length > 0);
+export const bootstrap = adminCreate.extend({ siteName: name, centralCatalogRef: z.string().trim().min(1).max(128).regex(/^[a-zA-Z0-9_-]+$/).optional() }).strict();
+export const listQuery = z.object({ limit: z.coerce.number().int().min(1).max(100).default(25), cursor: z.string().max(2048).optional() }).strict();

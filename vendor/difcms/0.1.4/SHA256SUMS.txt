@@ -1,0 +1,4 @@
+40af78a49fbbf94a577031ed0e5519ff3c2a1c5229046f00f04c811e241d2354  difcms-page-renderer-0.1.4.tgz
+bfe3166c41ebb2aa61c25b380dea513e4dfa10a79bfe44812a3f74dc4fb5975b  difcms-page-builder-0.1.4.tgz
+9fa407d1b2ffa04b5e1a5014646b9bc503f2ac331a3375cf64fef236b52bfc28  difcms-cms-api-0.1.4.tgz
+d88920601fe6a848f43ccc460d70b9fe4c7eb01e369087495e97dbcc61e0f65c  difcms-cms-admin-0.1.4.tgz

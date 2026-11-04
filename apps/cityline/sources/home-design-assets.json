@@ -1,0 +1,93 @@
+[
+  {
+    "fetchedAt": "2026-10-17T17:34:58.9559144Z",
+    "file": "public/original/iptv-shape-3.webp",
+    "sha256": "6be54e2d8193d2d17e4551ec5504f1aeb5797a6ac7010f67035e2b3842ba5d14",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/shape-18.png.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.0137474Z",
+    "file": "public/original/services-shape.webp",
+    "sha256": "43462244d7c5c6c87bb781fc7507b4ec73433bebbbe4b31f60952aebdf2eff6f",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/services-shape.png.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.0650653Z",
+    "file": "public/original/iptv-shape-2.webp",
+    "sha256": "21762c638e75e520d71101ffb56822a8ee2797859a2054399f47a742bcc48f7e",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/shape-17.png.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.1371954Z",
+    "file": "public/original/slide-1.jpeg",
+    "sha256": "013fcb86cfdbb2cd21e05fb4d1f4f38853b7964c251eb2004a1024f1e1a9cce9",
+    "url": "https://cityline.az/wp-content/uploads/2026/06/02.jpg-scaled.jpeg"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.2216908Z",
+    "file": "public/original/iptv-shape.webp",
+    "sha256": "fc4cca34feff2b3ed41c699e35f726981b10529579ee17507abfb675cf8e4b91",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/shape-7.png.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.2889522Z",
+    "file": "public/original/iptv-small.webp",
+    "sha256": "01f51cd3f8f7694988b324a06859f6fb3ec3f558cde065a12f3abb30de3e5091",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/our-content-3.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.3492504Z",
+    "file": "public/original/slide-4.jpeg",
+    "sha256": "12983bcd33b25027f5d29488bf077c3b139aaedbef7965af0691292ade6ea0e1",
+    "url": "https://cityline.az/wp-content/uploads/2026/10/yeni-olcu-1-.jpg.jpeg"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.3925787Z",
+    "file": "public/original/marquee-shape.webp",
+    "sha256": "ef6f2b0c3a50c99dcc03544578b93c14e87676f186b1d726b44e9ad20d66a090",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/shape-15.png.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.4407364Z",
+    "file": "public/original/pricing-2.webp",
+    "sha256": "98882dad5cb232fba0ba82e67ed22806507d272fa1d1f1e513a60967a4ad6243",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/pricing-2.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.5515073Z",
+    "file": "public/original/slide-2.jpeg",
+    "sha256": "3c4309e24364313d9621e21cc054b91519ecbe2ed9b3a961498bad98f230d21e",
+    "url": "https://cityline.az/wp-content/uploads/2026/10/cityline-yeniii.jpg.jpeg"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.6281228Z",
+    "file": "public/original/pricing-3.webp",
+    "sha256": "d2740e0bfbdda3e544fdcf2bb72b931a7ea1c489201d2f8337259c7c8e944a09",
+    "url": "https://cityline.az/wp-content/uploads/2024/03/pricing-3.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.6742161Z",
+    "file": "public/original/slide-3.jpeg",
+    "sha256": "cb125cac9f2ee3ba670583e479280239f9cc303af4fe00a256f1ef6932dbc00b",
+    "url": "https://cityline.az/wp-content/uploads/2026/10/yeni-olcu-copy.jpg.jpeg"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.7209933Z",
+    "file": "public/original/iptv.webp",
+    "sha256": "6d5b5d92d7d6c723ee80fbbecb5f66285fba30dafb00529b9887cc451c4a2f6c",
+    "url": "https://cityline.az/wp-content/uploads/2026/07/1-1-2.png.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:34:59.7831055Z",
+    "file": "public/original/features.webp",
+    "sha256": "759ec78476b395af3f058017e9999e6cf1105becd13672291cdf3e187d135496",
+    "url": "https://cityline.az/wp-content/uploads/2026/07/photo-1.png.webp"
+  },
+  {
+    "fetchedAt": "2026-10-17T17:35:00.5134436Z",
+    "license": "SIL-OFL-1.1",
+    "file": "public/fonts/SpaceGrotesk-variable.ttf",
+    "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf"
+  }
+]
