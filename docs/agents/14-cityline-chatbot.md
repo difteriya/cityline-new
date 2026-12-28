@@ -31,7 +31,7 @@ Mövcud bazaya köçürmə: CMS API-ni dayandır, kökdən `npx tsx apps/citylin
 
 ## Yoxlama
 
-Unit/SSR 55/55, public HTTP 9/9, typecheck PASS. Bazanın surəti üzərində: köçürmə 82 yazı, təkrar işləmə 0; CMS UI-də səhv rəngin rəddi, qaralama/yayım, yeni cavab yaratma və saytda görünməsi PASS. NOT RUN: production build, ekran oxuyucu, müstəqil QA (G5-01, G5-02), real müştəri sualları ilə ölçmə.
+Unit/SSR 55/55, public HTTP 9/9, typecheck PASS. Bazanın surəti üzərində: köçürmə 82 yazı, təkrar işləmə 0; CMS UI-də səhv rəngin rəddi, qaralama/yayım, yeni cavab yaratma və saytda görünməsi PASS. Production build (sayt və CMS admin) PASS; `next start` üzərində HTTP 9/9 və brauzer yoxlaması PASS, yerli PGlite CMS ilə. NOT RUN: ekran oxuyucu, müstəqil QA (G5-01, G5-02), real müştəri sualları ilə ölçmə.
 
 ## Production-dan əvvəl
 
@@ -41,4 +41,4 @@ SQL migrasiyası yoxdur, yalnız kontent yazıları əlavə olunur. Geri dönü�
 
 ## Next.js 16.5.3
 
-2026-12-28: `next` 16.4.2 → 16.5.3 (npm audit: 16.0.0–16.4.4 aralığında 7 advisory). Sonra: audit 0, typecheck PASS, unit 50/50, HTTP 9/9 dev serverdə. `LICENSE-INVENTORY.json` yenilənməyib: lokal `@swc/core` WASM əvəzləməsi inventarı təhrif edərdi; təmiz quraşdırmada `npm run licenses` işlədilməlidir. Production build NOT RUN.
+2026-12-28: `next` 16.4.2 → 16.5.3 (npm audit: 16.0.0–16.4.4 aralığında 7 advisory). Sonra: audit 0, typecheck PASS, unit 50/50, HTTP 9/9 dev serverdə. `LICENSE-INVENTORY.json` yenilənməyib: lokal `@swc/core` WASM əvəzləməsi inventarı təhrif edərdi; təmiz quraşdırmada `npm run licenses` işlədilməlidir. Production build PASS (lokal WASM əvəzləməsi ilə; təmiz quraşdırmada təkrarlanmalıdır).
