@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   getContentSnapshot,
+  readSnapshot,
   pageEntry,
   siteSettings,
   type ContentSnapshot,
@@ -22,7 +23,7 @@ test("CMS outage fails closed and never returns migration fixtures", async () =>
   try {
     process.env.CITYLINE_CMS_ORIGIN = "http://127.0.0.1:4201";
     globalThis.fetch = async () => new Response("", { status: 503 });
-    await assert.rejects(getContentSnapshot, /Published content unavailable/);
+    await assert.rejects(readSnapshot, /Published content unavailable/);
   } finally {
     globalThis.fetch = fetchOriginal;
     if (previous === undefined) delete process.env.CITYLINE_CMS_ORIGIN;
@@ -36,7 +37,7 @@ test("empty CMS publication stays empty and missing settings fails readiness", a
     process.env.CITYLINE_CMS_ORIGIN = "http://127.0.0.1:4201";
     globalThis.fetch = async () =>
       Response.json({ items: [], nextOffset: null });
-    const result = await getContentSnapshot();
+    const result = await readSnapshot();
     assert.equal(result.mode, "published-repository");
     assert.equal(result.entries.length, 0);
     assert.equal(result.tariffs.length, 0);
@@ -61,7 +62,7 @@ test("publication revision IDs flow into tariff dependency cache keys", async ()
         items: [{ ...entry, revisionId: "actual-published-revision" }],
         nextOffset: null,
       });
-    const result = await getContentSnapshot();
+    const result = await readSnapshot();
     assert.equal(result.tariffs[0].revision, "actual-published-revision");
   } finally {
     globalThis.fetch = fetchOriginal;
@@ -97,4 +98,24 @@ test("ready core translations get reciprocal canonical alternates", () => {
   assert.equal(ru.ready, true);
   assert.equal(ru.canonical, "/ru/about-us");
   assert.deepEqual(az.alternates, ru.alternates);
+});
+test("requests close together share one CMS read and a failure is retried", async () => {
+  const previous = process.env.CITYLINE_CMS_ORIGIN;
+  const fetchOriginal = globalThis.fetch;
+  let calls = 0;
+  try {
+    process.env.CITYLINE_CMS_ORIGIN = "http://127.0.0.1:4201";
+    globalThis.fetch = async () =>
+      ++calls === 1
+        ? new Response("", { status: 503 })
+        : Response.json({ items: [], nextOffset: null });
+    await assert.rejects(getContentSnapshot);
+    await Promise.all([getContentSnapshot(), getContentSnapshot()]);
+    await getContentSnapshot();
+    assert.equal(calls, 2);
+  } finally {
+    globalThis.fetch = fetchOriginal;
+    if (previous === undefined) delete process.env.CITYLINE_CMS_ORIGIN;
+    else process.env.CITYLINE_CMS_ORIGIN = previous;
+  }
 });

@@ -26,7 +26,7 @@ export interface ContentSnapshot {
   tariffs: Tariff[];
   technicalWorks: TechnicalWork[];
 }
-export const getContentSnapshot = cache(async (): Promise<ContentSnapshot> => {
+export async function readSnapshot(): Promise<ContentSnapshot> {
   const base = process.env.CITYLINE_CMS_ORIGIN;
   if (!base)
     return {
@@ -94,6 +94,19 @@ export const getContentSnapshot = cache(async (): Promise<ContentSnapshot> => {
           }) as unknown as TechnicalWork,
       ),
   };
+}
+// Published content spans several API pages and the CMS API allows 120 requests a minute,
+// so visitors arriving within the same few seconds share one read. Failures are not kept.
+const SHARE_MS = 3000;
+let shared: { at: number; value: Promise<ContentSnapshot> } | undefined;
+export const getContentSnapshot = cache((): Promise<ContentSnapshot> => {
+  if (shared && Date.now() - shared.at < SHARE_MS) return shared.value;
+  const current = { at: Date.now(), value: readSnapshot() };
+  shared = current;
+  current.value.catch(() => {
+    if (shared === current) shared = undefined;
+  });
+  return current.value;
 });
 export function pageEntry(snapshot: ContentSnapshot, slug: string) {
   return snapshot.entries.find((e) => e.slug === slug && e.payload.builderPage);

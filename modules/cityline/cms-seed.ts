@@ -1,3 +1,4 @@
+import { chatDefinitions, chatSeed } from "../chatbot/content";
 import { coreManifests } from "@difcms/page-renderer";
 import type {Json} from '@difcms/page-renderer';
 import type {ContentDefinition} from '@difcms/cms-api';
@@ -543,6 +544,10 @@ export const contentDefinitions: TrustedContentDefinition[] = [
               ]
             : [],
 }));
+contentDefinitions.push(
+  ...chatDefinitions.map((d) => ({ ...d, builderRegistry: [] as typeof coreManifests })),
+);
+migrationEntries.push(...chatSeed(stableId));
 migrationEntries.push({
   id: stableId("site-settings"),
   typeKey: "cityline.site-settings",

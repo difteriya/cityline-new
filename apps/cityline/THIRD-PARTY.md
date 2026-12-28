@@ -1,11 +1,11 @@
 # Asılılıqlar və media lisenziyaları
 
-2026-10-17. App-local lock/cache istifadə edilir; global npm konfiqurasiyası dəyişdirilməyib. Seçilmiş registry versiyaları exact pin-dir. Next16.4.2 rəsmi npm metadata-sı React ^19 peer-ni, next-intl4.14.9 Next ^16/React ^19 peer-ni qəbul edir; React19.3.1 ilə actual build/typecheck yoxlanıb.
+2026-10-17. App-local lock/cache istifadə edilir; global npm konfiqurasiyası dəyişdirilməyib. Seçilmiş registry versiyaları exact pin-dir. Next16.5.3 rəsmi npm metadata-sı React ^19 peer-ni, next-intl4.14.9 Next ^16/React ^19 peer-ni qəbul edir; React19.3.1 ilə actual build/typecheck yoxlanıb.
 
 | Paket | Pin / yerli mənbə | Lisenziya |
 |---|---|---|
 | @cityline/page-renderer | file:../../packages/page-renderer | UNLICENSED |
-| next | 16.4.2 | MIT |
+| next | 16.5.3 | MIT |
 | next-intl | 4.14.9 | MIT |
 | react | 19.3.1 | MIT |
 | react-dom | 19.3.1 | MIT |

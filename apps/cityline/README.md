@@ -4,7 +4,7 @@
 
 Cari təhvil: [ana səhifə və tariflər](../../docs/agents/08-cityline-home-tariffs.md). Sayt renderer-i `vendor/difcms`-dəki DifCMS 0.1.1 arxivindən gəlir. CMS hostu repository kökündə `npm run dev:cms-api` və `npm run dev:cms-admin` əmrləridir; portlar4201/5274 saxlanılıb. Mövcud DB avtomatik migrate/bootstrap edilmir. Lokal dependency bərpası, clean-install məhdudiyyəti və operator backup-u təhvil sənədindədir. Ayrı build üçün `CITYLINE_BUILD_DIR=.next-build` istifadə edin ki açıq preview-nun `.next` keşi pozulmasın.
 
-Agent 7 · Next.js 16.4.2 / React 19.3.1 / next-intl 4.14.9. AZ əsas, `/ru` və `/en` eyni strukturla işləyir. Orijinal biznes mətni AZ-dir; təsdiqsiz tərcümə AZ fallback, noindex/follow və AZ canonical alır. Canlı nümunə `http://127.0.0.1:5473/az` ünvanındadır.
+Agent 7 · Next.js 16.5.3 / React 19.3.1 / next-intl 4.14.9. AZ əsas, `/ru` və `/en` eyni strukturla işləyir. Orijinal biznes mətni AZ-dir; təsdiqsiz tərcümə AZ fallback, noindex/follow və AZ canonical alır. Canlı nümunə `http://127.0.0.1:5473/az` ünvanındadır.
 
 ```powershell
 npm ci --ignore-scripts --no-audit --no-fund --cache .cache/npm

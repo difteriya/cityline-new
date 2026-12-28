@@ -62,7 +62,8 @@ E-commerce implementasiyası, UI-də kontent tipi kod generasiyası, ödəniş g
 | Hazır bölməli builder və ayrıca renderer | 25 core element, 6 Cityline modulu və canlı CMS inteqrasiyası hazırdır | Build/typecheck PASS; renderer 32/32, builder 12/12 test PASS; koordinatorun real pointer/keyboard DnD, JSON roundtrip, locale və responsive yoxlaması PASS; müstəqil QA NOT RUN |
 | CMS kontent saxlama/yayımlama | İlk implementasiya hazırdır | API 33/33 test, CMS admin build və real draft/publish brauzer axını PASS; production NOT RUN |
 | Cityline public sayt | AZ/RU/EN routes, real published CMS API | Agent 7 təhvilinə bax; RU/EN şirkət tərcümələri gözlənilir |
-| Chatbot və müraciət göndərmə | NOT IMPLEMENTED | NOT RUN |
+| Chatbot | Ssenarili bot, AI yoxdur; mətn, cavab və rənglər CMS-dən idarə olunur; [təhvil](docs/agents/14-cityline-chatbot.md) | 12/12 developer testi və brauzer yoxlaması PASS; production və müstəqil QA NOT RUN |
+| Müraciət göndərmə | Yalnız development JSONL saxlanması; e-poçt/CMS paneli NOT IMPLEMENTED | Production NOT RUN |
 | Quraşdırma və bərpa | NOT IMPLEMENTED | NOT RUN |
 
 Platforma, A1 yerli CMS backend/interfeys təməli və müstəqil builder paketləri tamamlanıb; [platforma backend təhvili](docs/agents/02-platform-api.md), [platforma interfeys təhvili](docs/agents/03-platform-admin.md), [CMS backend təhvili](docs/agents/04-cms-api.md), [CMS interfeys təhvili](docs/agents/05-cms-admin.md), [builder/renderer təhvili](docs/agents/06-page-builder.md). Builder CMS-də draft/ETag/publish ilə saxlanır; standalone preview ayrıca RAM/JSON rejimidir. [Cari inteqrasiya sənədi](docs/agents/07-cms-integration.md). Platformada istifadəçi siyahısı və tam membership təyinat redaktəsi üçün backend əlavəsi lazımdır. Agent 9-un bridge-i və digər agentlər ayrıca başlanılmalıdır. [Ardıcıllıq](docs/architecture/agent-ownership.md), [açıq seçimlər](docs/architecture/open-questions.md).

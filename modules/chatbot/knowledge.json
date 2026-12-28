@@ -1,0 +1,1441 @@
+[
+  {
+    "id": "CL_001",
+    "topic": "Tarif və qoşulma",
+    "question": "İnternet tarifləri hansılardır?",
+    "shortLabel": "Tariflər",
+    "variants": [
+      "internet neceyedi",
+      "paketleri yaz",
+      "tarif",
+      "qiymetler",
+      "internet qiymeti",
+      "ayliq odenis ne qederdir"
+    ],
+    "answer": "Aylıq internet paketləri:\n{internet_tarifleri}\nÜnvan üzrə paket uyğunluğu yoxlanmalıdır.",
+    "callback": "Tarif seçmək və ya qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarifler",
+    "linkLabel": "Bütün tariflər",
+    "related": [
+      "İnternet + TV",
+      "Mənə hansı uyğundur?",
+      "Qoşulmaq istəyirəm"
+    ]
+  },
+  {
+    "id": "CL_002",
+    "topic": "Tarif və qoşulma",
+    "question": "İnternet + TV neçədir?",
+    "shortLabel": "İnternet + TV",
+    "variants": [
+      "tv ile internet",
+      "ikisi bir yerde nece",
+      "tv paketi qiymeti",
+      "internet ve tv"
+    ],
+    "answer": "Aylıq İnternet + TV paketləri:\n{tv_tarifleri}\nQoşulma imkanı və qoşulma üçün ödəniş ünvana görə yoxlanılır.",
+    "callback": "İnternet + TV paketinə qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarifler",
+    "linkLabel": "Bütün tariflər",
+    "related": [
+      "Tariflər",
+      "Qoşulmaq istəyirəm"
+    ]
+  },
+  {
+    "id": "CL_003",
+    "topic": "Tarif və qoşulma",
+    "question": "Ən ucuz paket hansıdır?",
+    "shortLabel": "",
+    "variants": [
+      "ucuz internet lazimdi",
+      "25 manatliq var"
+    ],
+    "answer": "Ən aşağı standart paket {en_ucuz_suret} Mbps — ayda {en_ucuz_qiymet} AZN-dir. Tələbə və ya uyğun sosial statusunuz varsa, güzəştli təklifləri də yoxlamaq olar.",
+    "callback": "Uyğun qiymətli paket seçmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarifler",
+    "linkLabel": "Bütün tariflər",
+    "related": []
+  },
+  {
+    "id": "CL_004",
+    "topic": "Tarif və qoşulma",
+    "question": "İnternet limitsizdir?",
+    "shortLabel": "",
+    "variants": [
+      "limit var",
+      "gb qutarir"
+    ],
+    "answer": "Bəli, internet paketləri limitsiz istifadə üçün təqdim olunur.",
+    "callback": "Limitsiz internetə qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_005",
+    "topic": "Tarif və qoşulma",
+    "question": "Ünvanımda xidmət var?",
+    "shortLabel": "",
+    "variants": [
+      "bizim binada var",
+      "Xirdalanda qosursuz",
+      "ehate dairesi",
+      "xidmet gosterdiyiniz erazi",
+      "bizim erazide internet var"
+    ],
+    "answer": "Cityline Bakı, Sumqayıt, Xırdalan, Binəqədi, Abşeron, Lənkəran, Yasamal, Xaçmaz, Suraxanı, Qəbələ, Tərtər, Cəlilabad, Xəzər, Goranboy və Göyçayda xidmət göstərir.",
+    "callback": "Ünvanınızda qoşulma imkanını yoxlamaq üçün zəhmət olmasa, dəqiq ünvanınızı (şəhər və ya rayon, küçə və ev nömrəsi) və əlaqə nömrənizi, həmçinin adınızı yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayaraq məlumat verəcək.",
+    "needsAddress": true,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_006",
+    "topic": "Tarif və qoşulma",
+    "question": "Necə qoşulum?",
+    "shortLabel": "Qoşulmaq istəyirəm",
+    "variants": [
+      "internet cekdirmek isteyirem",
+      "yeni abune olmaq",
+      "qosulmaq",
+      "qosulmaq isteyirem",
+      "internet qosdurmaq",
+      "muqavile baglamaq"
+    ],
+    "answer": "Cityline-a qoşulmaq üçün müraciətinizi buradan edə bilərsiniz.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı qoşulma barədə məlumat vermək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "Ünvanımda xidmət var?",
+      "Hansı sənəd lazımdır?",
+      "Qoşulma neçə gün çəkir?"
+    ]
+  },
+  {
+    "id": "CL_007",
+    "topic": "Tarif və qoşulma",
+    "question": "Hansı sənəd lazımdır?",
+    "shortLabel": "",
+    "variants": [
+      "vesiqe lazimdi",
+      "qosulmaq ucun sened",
+      "hansi senedler teleb olunur"
+    ],
+    "answer": "Müqavilə üçün şəxsiyyət vəsiqəsi tələb olunur; sənədləşmə ünvanda aparılır. Sənəd şəklini bu çata göndərməyin. Əlavə olaraq əgər güzəştli tariflərə qoşulacaqsınızsa güzəştdən yararlanmaq üçün təsdiqedici sənəd tələb olunur.",
+    "callback": "Qoşulma üçün müraciət etmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_008",
+    "topic": "Tarif və qoşulma",
+    "question": "Qoşulma neçə gün çəkir?",
+    "shortLabel": "",
+    "variants": [
+      "bu gun qosarsiz",
+      "usta ne vaxt gelecek"
+    ],
+    "answer": "Müraciətdən sonra 1 iş günü ərzində sizinlə əlaqə saxlanılaraq qoşulma vaxtı bildirilir.",
+    "callback": "Qoşulma vaxtını dəqiqləşdirmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_009",
+    "topic": "Tarif və qoşulma",
+    "question": "Qoşulma və modem pulsuzdur?",
+    "shortLabel": "",
+    "variants": [
+      "modem hediyyedi",
+      "qurasdirma neceye"
+    ],
+    "answer": "Qoşulma ödənişsiz həyata keçirilir, modem haqqı isə əraziyə görə tənzimlənir, istifadə müddətinə verilə və ya satış oluna bilər.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi, həmçinin dəqiq ünvanınızı (şəhər və ya rayon, küçə və ev nömrəsi) yazın. Çağrı mərkəzimizin əməkdaşı xərcləri dəqiqləşdirmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": true,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_010",
+    "topic": "Tarif və qoşulma",
+    "question": "Tarifimi necə dəyişim?",
+    "shortLabel": "",
+    "variants": [
+      "paketi artirmaq",
+      "tarifi azaltmaq"
+    ],
+    "answer": "",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Tarif dəyişikliyi barədə ətraflı məlumat vermək üçün çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_011",
+    "topic": "Tarif və qoşulma",
+    "question": "Biznes üçün internet varmı?",
+    "shortLabel": "",
+    "variants": [
+      "ofise internet",
+      "obyekt ucun paket",
+      "biznes internet"
+    ],
+    "answer": "Bəli, ofis və obyektlər üçün biznes interneti təqdim edirik. Qiymət və sürət obyektin ehtiyacına görə müəyyən edilir.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi, həmçinin obyektin ünvanını yazın. Çağrı mərkəzimizin əməkdaşı sizə uyğun təklif hazırlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": true,
+    "linkPath": "/biznes",
+    "linkLabel": "Biznes internet",
+    "related": []
+  },
+  {
+    "id": "CL_012",
+    "topic": "Tarif və qoşulma",
+    "question": "Mənə hansı paket uyğundur?",
+    "shortLabel": "Mənə hansı uyğundur?",
+    "variants": [
+      "ev ucun hansi yaxsidi",
+      "oyun ucun ne alım"
+    ],
+    "answer": "Eyni vaxtda neçə cihaz istifadə olunur və internet əsasən nə üçün lazımdır: video, oyun, iş, yoxsa gündəlik istifadə? Evin ümumi sahəsi də nəzərə alınmalıdır. Buna görə ilkin seçim təklif edə bilərəm.",
+    "callback": "Paket seçimi üzrə məsləhət almaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_013",
+    "topic": "Kampaniyalar",
+    "question": "Hansı kampaniyalar var?",
+    "shortLabel": "Kampaniyalar",
+    "variants": [
+      "aksiyalariniz nedir",
+      "endirim var",
+      "kampaniya",
+      "endirimler",
+      "kampaniyalar hansilardir"
+    ],
+    "answer": "Saytda “Gələcəyə aparan xətt”, “Dostluq sevindirir”, “Qayğı” və “Smart Home” təqdim olunur. Hansı ilə maraqlanırsınız? Hazırkı aktivlik ayrıca yoxlanmalıdır.",
+    "callback": "Kampaniyaya qoşulmaq və ya şərtləri öyrənmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "Tələbə endirimi",
+      "Dost bonusu",
+      "Qayğı tarifi",
+      "Smart Home"
+    ]
+  },
+  {
+    "id": "CL_014",
+    "topic": "Kampaniyalar",
+    "question": "Tələbələrə endirim varmı?",
+    "shortLabel": "Tələbə endirimi",
+    "variants": [
+      "telebeyem",
+      "student endirimi",
+      "telebe endirimi",
+      "telebe tarifi"
+    ],
+    "answer": "Saytda aktiv Tələbə Plus kartı olan tələbələr üçün internet tariflərinə 25% endirim göstərilir. Hazırkı tətbiq şərtlərini əvvəlcədən dəqiqləşdirin.",
+    "callback": "Tələbə endirimindən yararlanmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarif/gələcəyə-aparan-xətt",
+    "linkLabel": "Tələbə kampaniyası",
+    "related": []
+  },
+  {
+    "id": "CL_015",
+    "topic": "Kampaniyalar",
+    "question": "Tələbə kartı mütləqdirmi?",
+    "shortLabel": "",
+    "variants": [
+      "adi telebe bileti olar",
+      "telebe plus yoxdu"
+    ],
+    "answer": "Kampaniya üçün aktiv Tələbə Plus kartı göstərilir. Başqa tələbə sənədiniz varsa, onunla müraciət imkanını yoxlaya bilərik.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sənəd şərtini izah etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_016",
+    "topic": "Kampaniyalar",
+    "question": "Tələbə endirimi TV-yə aiddir?",
+    "shortLabel": "",
+    "variants": [
+      "internet tv ye 25 faiz",
+      "butun paketlere aiddi"
+    ],
+    "answer": "İnternet + TV paketinə də ümumilikdə 25 faiz endirim tətbiq olunur.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı paket şərtlərini izah etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_017",
+    "topic": "Kampaniyalar",
+    "question": "Tələbə endirimi ilə neçə ödəyərəm?",
+    "shortLabel": "",
+    "variants": [
+      "25 manata 25 faiz nece edir",
+      "telebe qiymetini hesabla"
+    ],
+    "answer": "{en_ucuz_qiymet} AZN-lik tarifə 25% endirim tətbiq olunarsa, məbləğ {en_ucuz_25_faiz_endirimle} AZN olar. Bu hesab nümunəsidir; həmin paketə kampaniyanın tətbiqi əvvəlcə təsdiqlənməlidir.",
+    "callback": "Endirimli ödənişinizi dəqiqləşdirmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_018",
+    "topic": "Kampaniyalar",
+    "question": "Dostumu gətirsəm nə qazanaram?",
+    "shortLabel": "Dost bonusu",
+    "variants": [
+      "dost getirme bonusu",
+      "referal var",
+      "dost kampaniyasi",
+      "dostumu devet etmek"
+    ],
+    "answer": "“Dostluq sevindirir” elanında həm dəvət edən abunəçiyə (standart 25 AZN-lik tarifdə), həm qoşulan dosta 25 AZN bonus göstərilir.",
+    "callback": "Dost dəvətini qeydiyyata almaq və ya şərtləri öyrənmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarif/dost-xətti-2",
+    "linkLabel": "Dost kampaniyası",
+    "related": []
+  },
+  {
+    "id": "CL_019",
+    "topic": "Kampaniyalar",
+    "question": "Dost bonusu nə vaxt gəlir?",
+    "shortLabel": "",
+    "variants": [
+      "25 manat oturmayib",
+      "bonus ne vaxt yazilir"
+    ],
+    "answer": "Bonus avtomatik olaraq aktivləşdirilmir. Bonusun tətbiq olunması üçün xidmətə qoşulan müştəri çağrı mərkəzi ilə əlaqə saxlayaraq tələb olunan məlumatları mütləq təqdim etməlidir. Dostunuzun qoşulduğu tarixi bilirsinizsə, onu da qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı bonus statusunu dəqiqləşdirmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_020",
+    "topic": "Kampaniyalar",
+    "question": "Bir neçə dost dəvət edə bilərəm?",
+    "shortLabel": "",
+    "variants": [
+      "uc dost getirsem",
+      "her dosta 25 manat"
+    ],
+    "answer": "Bəli, Cityline-a bir neçə dostunuzu dəvət edə bilərsiniz.",
+    "callback": "Bonusun necə hesablandığını öyrənmək üçün zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayıb kampaniyanın şərtlərini izah edəcək.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_021",
+    "topic": "Kampaniyalar",
+    "question": "Köhnə abunəçilərə kampaniya var?",
+    "shortLabel": "",
+    "variants": [
+      "men coxdan abuneyem",
+      "kohne musterilere endirim"
+    ],
+    "answer": "Uyğunluq kampaniyaya görə dəyişir. Hansı təkliflə maraqlanırsınız?",
+    "callback": "Mövcud abunəliyiniz üzrə uyğunluğu yoxlatmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "Tələbə endirimi",
+      "Dost bonusu",
+      "Qayğı tarifi",
+      "Smart Home"
+    ]
+  },
+  {
+    "id": "CL_022",
+    "topic": "Kampaniyalar",
+    "question": "İki endirimi birləşdirmək olar?",
+    "shortLabel": "",
+    "variants": [
+      "telebe ve veteran endirimi",
+      "iki kampaniya birlikde"
+    ],
+    "answer": "“Qayğı” kampaniyasının şərtinə görə hər abunəçi yalnız bir kampaniyadan yararlana bilər.",
+    "callback": "Kampaniya şərtlərini dəqiqləşdirmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_023",
+    "topic": "Kampaniyalar",
+    "question": "Kampaniya nə vaxta qədərdir?",
+    "shortLabel": "",
+    "variants": [
+      "aksiya bitib",
+      "son tarix nedir"
+    ],
+    "answer": "Hansı kampaniyanı nəzərdə tutursunuz? Kampaniyanın adını da qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı bitmə tarixini və şərtləri dəqiqləşdirmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_024",
+    "topic": "Kampaniyalar",
+    "question": "Qayğı tarifi kimlər üçündür?",
+    "shortLabel": "Qayğı tarifi",
+    "variants": [
+      "sosial paket kimlere",
+      "sehid ailesine endirim",
+      "qaygi tarifi",
+      "sosial tarif"
+    ],
+    "answer": "Müəyyən şəhid ailəsi üzvləri, və əlilliyi olan şəxslər daxil olmaqla sosial kateqoriyalar üçündür. Dəqiq uyğunluq status sənədi ilə yoxlanır.",
+    "callback": "Qayğı tarifinə müraciət etmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarif/qaygi-xətti",
+    "linkLabel": "Qayğı tarifi",
+    "related": [
+      "Veteranlar üçün",
+      "Əlilliyi olanlar üçün",
+      "Lazımi sənədlər"
+    ]
+  },
+  {
+    "id": "CL_025",
+    "topic": "Kampaniyalar",
+    "question": "Veteranlar üçün tariflər necədir?",
+    "shortLabel": "Veteranlar üçün",
+    "variants": [
+      "veteranam",
+      "veteran 10 manat",
+      "veteran tarifi",
+      "veteran endirimi"
+    ],
+    "answer": "Veteranlar üçün internet: 100 Mbps — 10 AZN, 200 Mbps — 15 AZN; internet + TV: 100 Mbps — 18 AZN, 200 Mbps — 20 AZN/ay.",
+    "callback": "Veteran tarifinə qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarif/qaygi-xətti",
+    "linkLabel": "Qayğı tarifi",
+    "related": []
+  },
+  {
+    "id": "CL_026",
+    "topic": "Kampaniyalar",
+    "question": "Əlilliyi olan şəxslərə hansı tarif var?",
+    "shortLabel": "Əlilliyi olanlar üçün",
+    "variants": [
+      "elillik endirimi",
+      "ikinci qrup ucun"
+    ],
+    "answer": "I, II və III qrup üçün 100 Mbps internet 15 AZN/ay, internet + TV 18 AZN/ay göstərilir. Rəsmi status sənədi tələb olunur.",
+    "callback": "Güzəştli tarifə qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarif/qaygi-xətti",
+    "linkLabel": "Qayğı tarifi",
+    "related": []
+  },
+  {
+    "id": "CL_027",
+    "topic": "Kampaniyalar",
+    "question": "Qayğı və veteran tarifi üçün hansı sənəd lazımdır?",
+    "shortLabel": "Lazımi sənədlər",
+    "variants": [
+      "sosial tarife sened",
+      "veteran vesiqesi yetir"
+    ],
+    "answer": "Statusunuza uyğun veteran vəsiqəsi, əlilliyi və ya şəhid ailəsi üzvlüyünü təsdiqləyən rəsmi sənəd tələb olunur.",
+    "callback": "Qoşulma və sənədləşmə barədə kömək almaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_028",
+    "topic": "Kampaniyalar",
+    "question": "Qayğı tarifini iki evdə istifadə edə bilərəm?",
+    "shortLabel": "",
+    "variants": [
+      "iki unvana sosial tarif",
+      "anamgil ve oz evim"
+    ],
+    "answer": "Şərtə görə hüququ olan abunəçi “Qayğı” tarifindən yalnız bir yaşayış ünvanında yararlana bilər.",
+    "callback": "Ünvan üzrə uyğunluğu yoxlatmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_029",
+    "topic": "Kampaniyalar",
+    "question": "Smart Home nədir?",
+    "shortLabel": "Smart Home",
+    "variants": [
+      "ağıllı ev nədir",
+      "kamera paketi var?",
+      "smart home necə işləyir?",
+      "smart home",
+      "agilli ev"
+    ],
+    "answer": "Smart Home Cityline interneti ilə birlikdə kamera və ağıllı sensorlar əldə etməyə imkan verən xidmətdir. Avadanlıq seçdiyiniz paketə görə dəyişir. Paketlər 32 AZN/aydan başlayır.",
+    "callback": "Smart Home-a qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarif/smart-home",
+    "linkLabel": "Smart Home",
+    "related": [
+      "Qiymətlər",
+      "Qoşulmaq"
+    ]
+  },
+  {
+    "id": "CL_030",
+    "topic": "Kampaniyalar",
+    "question": "Smart Home qiyməti və tərkibi nədir?",
+    "shortLabel": "Qiymətlər",
+    "variants": [
+      "smart home qiyməti",
+      "ən ucuz smart home paketi hansıdır?",
+      "kamera internetlə neçəyədir?"
+    ],
+    "answer": "Smart Home paketlərinin internet daxil aylıq qiymətləri belədir:\n- Təhlükəsizlik — 32 AZN\n- Güvənli Ev — 34 AZN\n- Wi-Fi Güvən — 35 AZN\n- Rahat İqlim — 40 AZN\n- Ailə Güvən — 42 AZN\n- Ağıllı Ev — 47 AZN\n- Tam Nəzarət — 50 AZN\n- Ağıllı Yaşam — 54 AZN\nBütün qiymətlərə 200 Mbps-dək internet daxildir. Tərkibini öyrənmək istədiyiniz paketin adını yazın.",
+    "callback": "Seçdiyiniz Smart Home paketinə qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/tarif/smart-home",
+    "linkLabel": "Smart Home",
+    "related": []
+  },
+  {
+    "id": "CL_031",
+    "topic": "Kampaniyalar",
+    "question": "Smart Home-da 12 aydan sonra nə ödəyirəm?",
+    "shortLabel": "",
+    "variants": [
+      "bir ilden sonra kamera pulu",
+      "12 ay bitende"
+    ],
+    "answer": "Şərtlərə görə 12 aydan sonra Smart Home üçün əlavə ödəniş olmur; yalnız internet ödənişi davam edir.",
+    "callback": "Paketinizin ödəniş şərtlərini dəqiqləşdirmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_032",
+    "topic": "Kampaniyalar",
+    "question": "Smart Home quraşdırılması pulsuzdur?",
+    "shortLabel": "",
+    "variants": [
+      "kamera qurasdirma pulu",
+      "smart home catdirilma"
+    ],
+    "answer": "Bu təklifdə çatdırılma və quraşdırılma pulsuzdur.",
+    "callback": "Smart Home quraşdırılması üçün müraciət etmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_032A",
+    "topic": "Kampaniyalar",
+    "question": "Smart Home-a necə qoşulum?",
+    "shortLabel": "Qoşulmaq",
+    "variants": [
+      "smart home qosulmaq isteyirem",
+      "agilli ev qurasdirmaq"
+    ],
+    "answer": "",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı Smart Home-a qoşulma barədə məlumat vermək üçün sizinlə əlaqə saxlayacaq. Paket seçmisinizsə, adını da qeyd edin.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_033",
+    "topic": "Kampaniyalar",
+    "question": "Dost bonusunu nağd götürə bilərəm?",
+    "shortLabel": "",
+    "variants": [
+      "25 manati cekmek olar",
+      "bonus pulunu karta at"
+    ],
+    "answer": "Xeyr, dost bonusunu nağdlaşdırmaq və ya bank kartına köçürmək mümkün deyil. Bonusdan yalnız növbəti Cityline ödənişlərinizdə istifadə edə bilərsiniz.",
+    "callback": "Bonusun hesabınızda necə tətbiq olunduğunu yoxlatmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_034",
+    "topic": "Ödəniş və hesab",
+    "question": "İnterneti necə ödəyim?",
+    "shortLabel": "Ödəniş",
+    "variants": [
+      "hara pul atim",
+      "emanatla odeye bilerem",
+      "odenis",
+      "odenis etmek",
+      "nece odenis edim",
+      "balans artirmaq",
+      "pul yuklemek"
+    ],
+    "answer": "Rəsmi ödəniş üsulları və abunəçi kodunuz üzrə sizə məlumat verə bilərik. Kart məlumatlarınızı çata göndərməyin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı ödəniş qaydasını izah etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "Balansım",
+      "Ödədim, açılmır",
+      "Kodumu unutmuşam"
+    ]
+  },
+  {
+    "id": "CL_035",
+    "topic": "Ödəniş və hesab",
+    "question": "1 manat ödəsəm işləyər?",
+    "shortLabel": "",
+    "variants": [
+      "bir manatliq internet",
+      "gunluk odeyim"
+    ],
+    "answer": "Tarifdən asılı olaraq 1 AZN ilə də istifadə imkanı göstərilir. Müddət tarifinizə və hesab vəziyyətinizə görə yoxlanmalıdır.",
+    "callback": "1 AZN ödənişlə xidmətin nə qədər aktiv qalacağını dəqiqləşdirmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_036",
+    "topic": "Ödəniş və hesab",
+    "question": "Balansım nə qədərdir?",
+    "shortLabel": "Balansım",
+    "variants": [
+      "balansima bax",
+      "hesabda nece manat var",
+      "balans"
+    ],
+    "answer": "Balansınızı öyrənmək üçün hesabınız yoxlanmalıdır.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı balans sorğunuzu yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_037",
+    "topic": "Ödəniş və hesab",
+    "question": "Borcum varmı?",
+    "shortLabel": "",
+    "variants": [
+      "borcumu de",
+      "ne qeder odemeliyem",
+      "borc"
+    ],
+    "answer": "Borc və ödəniləcək məbləğ abunə hesabı üzrə yoxlanılır.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı ödəniş məbləğini dəqiqləşdirmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_038",
+    "topic": "Ödəniş və hesab",
+    "question": "Ödəniş kodumu unutmuşam.",
+    "shortLabel": "Kodumu unutmuşam",
+    "variants": [
+      "abune kodum yoxdu",
+      "musteri nomremi bilmirəm"
+    ],
+    "answer": "Ödəniş kodunuzun bərpası üçün hesab sahibinin məlumatları təsdiqlənə bilər.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı ödəniş kodunun bərpasına kömək etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_039",
+    "topic": "Ödəniş və hesab",
+    "question": "Pul ödəmişəm, internet açılmır.",
+    "shortLabel": "Ödədim, açılmır",
+    "variants": [
+      "pul atmisam acilmir",
+      "odedim net yoxdu"
+    ],
+    "answer": "Qəbzdəki abunəçi kodunu yoxlayın. Ödənişin tarixini və məbləğini qeyd edin. Modemdə LOS işığı qırmızı yanırsa, bunu da bildirin. (Bəzi modemlərdə LOS işığı yoxdur, bu sadəcə GPON abunəçilərinə aiddir)",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı ödənişi və bağlantını yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_040",
+    "topic": "Ödəniş və hesab",
+    "question": "Yanlış hesaba ödəmişəm.",
+    "shortLabel": "",
+    "variants": [
+      "basqa koda pul atdim",
+      "odenisi geri qaytarin"
+    ],
+    "answer": "Qəbzi saxlayın. Ödəniş tarixini və məbləğini qeyd edin. Düzəliş və ya geri qaytarma imkanı yoxlamadan sonra müəyyən olunur.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı ödənişi yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_041",
+    "topic": "Ödəniş və hesab",
+    "question": "Ödəniş nə vaxt bitəcək?",
+    "shortLabel": "",
+    "variants": [
+      "internetim ne vaxt kesilir",
+      "nece gunum qalib"
+    ],
+    "answer": "Xidmətin nə vaxta qədər aktiv qalması tarifiniz və balansınız üzrə yoxlanılır.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı dəqiq tarixi bildirmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_042",
+    "topic": "Ödəniş və hesab",
+    "question": "Xidməti müvəqqəti dayandıra bilərəm?",
+    "shortLabel": "",
+    "variants": [
+      "bir ay evde olmayacam",
+      "interneti dondurmaq",
+      "interneti muveqqeti baglamaq"
+    ],
+    "answer": "Xidməti hansı tarixlər arasında dayandırmaq istədiyinizi qeyd edin. Qeyd edək ki, ay ərzində 2 dəfə, il ərzində isə ümumi sadəcə 2 ay xidməti dayandırmaq mümkündür.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı dayandırma imkanını və şərtlərini izah etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_043",
+    "topic": "Ödəniş və hesab",
+    "question": "Başqa ünvana köçürmək olar?",
+    "shortLabel": "",
+    "variants": [
+      "kocurem interneti aparim",
+      "unvani deyismek",
+      "evi deyisirem",
+      "yeni eve kocmek"
+    ],
+    "answer": "Xidmətin köçürülməsi üçün yeni ünvan üzrə əhatəni yoxlamaq lazımdır.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi, həmçinin yeni ünvanınızı (şəhər və ya rayon, küçə və ev nömrəsi) yazın. Çağrı mərkəzimizin əməkdaşı köçürmə şərtlərini dəqiqləşdirmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": true,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_044",
+    "topic": "Ödəniş və hesab",
+    "question": "Müqaviləni necə ləğv edim?",
+    "shortLabel": "",
+    "variants": [
+      "abuneliyi bagla",
+      "sizden cixmaq isteyirem",
+      "muqavileni baglamaq",
+      "imtina etmek"
+    ],
+    "answer": "Müqaviləyə xitam, yekun hesablaşma və avadanlığın qaytarılması şərtləri abunəliyiniz üzrə dəqiqləşdirilir.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı xitam qaydasını izah etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_045",
+    "topic": "Ödəniş və hesab",
+    "question": "Kəsintiyə görə kompensasiya var?",
+    "shortLabel": "",
+    "variants": [
+      "islemeyen gunlerin pulu",
+      "odenisimi qaytarin"
+    ],
+    "answer": "Kompensasiya imkanı kəsintinin müddəti və müqavilə şərtləri yoxlanıldıqdan sonra qiymətləndirilir. Kəsintinin nə vaxt başladığını qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı müraciətinizi araşdırmaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_046",
+    "topic": "Texniki dəstək",
+    "question": "İnternet işləmir.",
+    "shortLabel": "İnternet işləmir",
+    "variants": [
+      "net yoxdu",
+      "internet getdi",
+      "internet kesilib",
+      "internet yox",
+      "internet acilmir",
+      "wifi islemir",
+      "modem islemir",
+      "internet qosulmur"
+    ],
+    "answer": "Problem bütün cihazlarda olur? Modemin enerji və LOS işıqlarının vəziyyətini yazın. Modemi bir dəfə yenidən başladıb 2–3 dəqiqə gözləyin; Reset düyməsini basmayın.",
+    "callback": "Problem davam edirsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı texniki dəstək almaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "LOS qırmızı yanır",
+      "Bir cihazda işləmir",
+      "Wi-Fi var, internet yox",
+      "Usta çağırmaq"
+    ]
+  },
+  {
+    "id": "CL_047",
+    "topic": "Texniki dəstək",
+    "question": "LOS qırmızı yanır.",
+    "shortLabel": "LOS qırmızı yanır",
+    "variants": [
+      "qirmizi isiq yanib sonur",
+      "los yanir",
+      "los isigi",
+      "modemde qirmizi isiq"
+    ],
+    "answer": "GPON cihazında qırmızı LOS işığı optik siqnal problemi göstərə bilər. Optik kabeli çıxarmayın.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı xəttin vəziyyətini yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_048",
+    "topic": "Texniki dəstək",
+    "question": "Wi-Fi var, internet yoxdur.",
+    "shortLabel": "Wi-Fi var, internet yox",
+    "variants": [
+      "wifi qosulur acmir",
+      "connected no internet"
+    ],
+    "answer": "Bu hal digər cihazlarda da baş verir? Modemin işıqlarını yoxlayın və bir dəfə yenidən başladın. Bütün cihazlarda davam edirsə, xətt və hesab vəziyyəti yoxlanmalıdır.",
+    "callback": "Problem davam edirsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı texniki dəstək almaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_049",
+    "topic": "Texniki dəstək",
+    "question": "İnternet çox zəifdir.",
+    "shortLabel": "Zəif sürət",
+    "variants": [
+      "net cox zeifdi",
+      "sureti yoxdur",
+      "internet yavasdir",
+      "suret zeifdir",
+      "internet zeifdir",
+      "wifi zeifdir"
+    ],
+    "answer": "Yoxlama Wi-Fi ilə aparılır, yoxsa kabellə? Böyük yükləmələri dayandırıb, mümkündürsə, kompüterdə kabel bağlantısı ilə sürəti ölçün. Tarifinizi və nəticəni yazın.",
+    "callback": "Sürət zəif qalırsa, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı texniki dəstək almaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "Speedtest azdır",
+      "Digər otaqda tutmur",
+      "Ping yüksəkdir"
+    ]
+  },
+  {
+    "id": "CL_050",
+    "topic": "Texniki dəstək",
+    "question": "Speedtest niyə tarifdən azdır?",
+    "shortLabel": "Speedtest azdır",
+    "variants": [
+      "300 almisam 80 gelir",
+      "suretim catmir"
+    ],
+    "answer": "Wi-Fi nəticəsi cihaz və siqnaldan təsirlənə bilər. Bütün avadanlıqlarda WI-FI-ı bağlayıb, kabel ilə ölçməni də müqayisə edin. Tarifinizi, modem modelini və hər iki nəticəni yazın.",
+    "callback": "Kabellə ölçmədə də fərq qalırsa, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı texniki dəstək almaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_051",
+    "topic": "Texniki dəstək",
+    "question": "İnternet tez-tez kəsilir.",
+    "shortLabel": "",
+    "variants": [
+      "net gedib gelir",
+      "her bes deqiqe kesilir",
+      "internet kesilir",
+      "internet qirilir"
+    ],
+    "answer": "Kəsinti bütün cihazlarda olur, yoxsa birində? Həmin anda modem işıqları dəyişirmi? Mümkünsə, kabel ilə də yoxlayın.",
+    "callback": "Təkrarlanan kəsintiləri yoxlatmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_052",
+    "topic": "Texniki dəstək",
+    "question": "Wi-Fi digər otaqda tutmur.",
+    "shortLabel": "Digər otaqda tutmur",
+    "variants": [
+      "yataq otaginda cekmir",
+      "uzaqda siqnal yoxdu"
+    ],
+    "answer": "Modemi açıq və evin daha mərkəzi yerində yerləşdirmək kömək edə bilər. Evin sahəsi və modem modelini yazın; əlavə əhatə həllinə ehtiyac dəqiqləşdirilə bilər.",
+    "callback": "Wi-Fi əhatəsi üçün uyğun həll öyrənmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_053",
+    "topic": "Texniki dəstək",
+    "question": "Yalnız bir cihazda işləmir.",
+    "shortLabel": "Bir cihazda işləmir",
+    "variants": [
+      "telefonda yoxdu televizorda var",
+      "noutbuk qosulmur"
+    ],
+    "answer": "Digər cihazlar işləyirsə, həmin cihazda Wi-Fi-ni söndürüb yandırın və cihazı yenidən başladın. Hansı cihazdır və hansı xəta görünür?",
+    "callback": "Problem davam edirsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı texniki dəstək almaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_054",
+    "topic": "Texniki dəstək",
+    "question": "Oyunlarda ping yüksəkdir.",
+    "shortLabel": "Ping yüksəkdir",
+    "variants": [
+      "pubg lag verir",
+      "oyunda donur"
+    ],
+    "answer": "Hansı oyun və serverdə olur? Mümkünsə, kabel ilə yoxlayın və fon yükləmələrini dayandırın. Ping nəticəsini yazın; konkret pingə əvvəlcədən zəmanət vermək olmur.",
+    "callback": "Problem davam edirsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı bağlantını yoxlatmaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_055",
+    "topic": "Texniki dəstək",
+    "question": "Video donur.",
+    "shortLabel": "",
+    "variants": [
+      "youtube donur",
+      "netflix acilmir"
+    ],
+    "answer": "Problem yalnız bir tətbiqdədir, yoxsa digər saytlarda da? Başqa cihazda yoxlayın və Wi-Fi, yoxsa kabel istifadə etdiyinizi yazın.",
+    "callback": "Donma davam edirsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı texniki dəstək almaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_056",
+    "topic": "Texniki dəstək",
+    "question": "Wi-Fi şifrəmi unutmuşam.",
+    "shortLabel": "",
+    "variants": [
+      "wifi parolum yadimda deyil",
+      "sifreni de",
+      "wifi sifresi",
+      "wifi sifresini unutdum"
+    ],
+    "answer": "Wi-Fi şifrəsi ilə bağlı hesab sahibinin məlumatları yoxlanıla bilər. Şifrənizi çata göndərməyin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı Wi-Fi şifrəsi ilə bağlı kömək etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_057",
+    "topic": "Texniki dəstək",
+    "question": "Wi-Fi adını və şifrəsini dəyişim.",
+    "shortLabel": "",
+    "variants": [
+      "wifi adini deyis",
+      "parolu yenile",
+      "wifi sifresini deyismek"
+    ],
+    "answer": "Addımlar modem modelindən asılıdır. Modeli qeyd edin. Mövcud şifrənizi çata göndərməyin.",
+    "callback": "Modeminiz üçün uyğun təlimat almaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_058",
+    "topic": "Texniki dəstək",
+    "question": "Reset düyməsini basmışam.",
+    "shortLabel": "",
+    "variants": [
+      "modemi sifirladim",
+      "resetden sonra islemir"
+    ],
+    "answer": "Zavod ayarlarına sıfırlama bağlantı parametrlərini silmiş ola bilər. Modemin modelini bilirsinizsə, onu da qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı bağlantının bərpasına kömək etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_059",
+    "topic": "Texniki dəstək",
+    "question": "Ərazidə qəza varmı?",
+    "shortLabel": "",
+    "variants": [
+      "hamida internet yoxdur",
+      "bizim binada problem var",
+      "texniki isler",
+      "qeza var"
+    ],
+    "answer": "Cari kəsinti vəziyyəti ünvan üzrə yoxlanılır.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi, həmçinin dəqiq ünvanınızı (şəhər və ya rayon, küçə və ev nömrəsi) yazın. Çağrı mərkəzimizin əməkdaşı ərazinizdəki vəziyyəti yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": true,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_060",
+    "topic": "Texniki dəstək",
+    "question": "İnternet nə vaxt düzələcək?",
+    "shortLabel": "",
+    "variants": [
+      "ne vaxt gelecek",
+      "bir saata duzeler"
+    ],
+    "answer": "Bərpa vaxtı texniki yoxlamadan sonra dəqiqləşir. Ümumi ərazi üzrə çətinlik yaşanırsa vaxtı bildirmək mümkün deyil, ən qısa müddətdə həll olunması üçün işlər görülür. Problemin nə vaxt başladığını qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi, həmçinin dəqiq ünvanınızı (şəhər və ya rayon, küçə və ev nömrəsi) yazın. Çağrı mərkəzimizin əməkdaşı cari vəziyyət barədə məlumat vermək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": true,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_061",
+    "topic": "Texniki dəstək",
+    "question": "Usta çağırmaq istəyirəm.",
+    "shortLabel": "Usta çağırmaq",
+    "variants": [
+      "texnik gelsin",
+      "evde baxmaq lazimdi",
+      "usta lazimdir",
+      "usta gonderin"
+    ],
+    "answer": "Problemi qısa təsvir edin. Müraciət nömrəniz varsa, onu da qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi, həmçinin dəqiq ünvanınızı (şəhər və ya rayon, küçə və ev nömrəsi) yazın. Çağrı mərkəzimizin əməkdaşı texniki baxışı dəqiqləşdirmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": true,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_062",
+    "topic": "Texniki dəstək",
+    "question": "Öz modemimi istifadə edə bilərəm?",
+    "shortLabel": "",
+    "variants": [
+      "oz routerim var",
+      "basqa modem qosmaq"
+    ],
+    "answer": "Uyğunluq modeminizin modelindən və xəttin texnologiyasından asılıdır. Cihazın modelini də qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı modemin uyğunluğunu yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_063",
+    "topic": "Texniki dəstək",
+    "question": "Statik IP varmı?",
+    "shortLabel": "",
+    "variants": [
+      "daimi ip lazimdi",
+      "kamera ucun ip",
+      "statik ip",
+      "static ip"
+    ],
+    "answer": "Saytdakı məlumatda statik IP üçün aylıq 5 AZN göstərilir. Aktivləşdirmə qaydası və uyğunluq abunəliyiniz üzrə yoxlanılır.",
+    "callback": "Statik IP üçün müraciət etmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_064",
+    "topic": "TV və digər xidmətlər",
+    "question": "IPTV nədir?",
+    "shortLabel": "",
+    "variants": [
+      "iptv nedir",
+      "internetten tv"
+    ],
+    "answer": "IPTV kanalları internet üzərindən izləmək xidmətidir. Cityline IPTV səhifəsində 250-dən çox kanal göstərilir.",
+    "callback": "IPTV-yə qoşulmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/xidmetlerimiz/iptv",
+    "linkLabel": "IPTV",
+    "related": []
+  },
+  {
+    "id": "CL_065",
+    "topic": "TV və digər xidmətlər",
+    "question": "Rəqəmsal TV-də neçə kanal var?",
+    "shortLabel": "",
+    "variants": [
+      "kanal sayi",
+      "130 kanal var"
+    ],
+    "answer": "Rəqəmsal TV xidmətində 130-dan çox kanal var.",
+    "callback": "Rəqəmsal TV-yə qoşulmaq və ya konkret kanalı yoxlatmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/xidmetlerimiz/reqemsal-tv",
+    "linkLabel": "Rəqəmsal TV",
+    "related": []
+  },
+  {
+    "id": "CL_066",
+    "topic": "TV və digər xidmətlər",
+    "question": "Konkret kanalınız varmı?",
+    "shortLabel": "",
+    "variants": [
+      "idman kanali var",
+      "turk kanallari hansilardi",
+      "kanal siyahisi",
+      "hansi kanallar var"
+    ],
+    "answer": "Axtardığınız kanalın adını və IPTV, yoxsa rəqəmsal TV istifadə etdiyinizi qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı kanalın paketinizdə olub-olmadığını yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_067",
+    "topic": "TV və digər xidmətlər",
+    "question": "Televizor göstərmir.",
+    "shortLabel": "TV",
+    "variants": [
+      "kanallar itib",
+      "ekran qaradi",
+      "tv islemir",
+      "tv kanallari gostermir"
+    ],
+    "answer": "Televizor və qəbuledicinin açıq olduğunu və kabel bağlantısını yoxlayın. Problem bütün kanallarda olur, yoxsa yalnız birində?",
+    "callback": "Problem davam edirsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı texniki dəstək almaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_068",
+    "topic": "TV və digər xidmətlər",
+    "question": "Bir neçə televizor qoşa bilərəm?",
+    "shortLabel": "",
+    "variants": [
+      "ikinci televizor",
+      "3 tv neceye"
+    ],
+    "answer": "1 rəqəmsal TV üçün qoşulma ödənişsizdir, 2ci TV üçün 10 azn, 3 və 4cü TV xidməti olarsa 20 azn qoşulma pulu alınır.",
+    "callback": "Əlavə televizor üçün şərtləri dəqiqləşdirmək istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_069",
+    "topic": "TV və digər xidmətlər",
+    "question": "TV üçün əlavə kabel lazımdır?",
+    "shortLabel": "",
+    "variants": [
+      "tv ye yeni kabel",
+      "internet kabeli ile olar"
+    ],
+    "answer": "Mövcud Cityline abunəçiləri üçün rəqəmsal TV-yə ayrıca kabel lazım olmadığı qeyd olunur (bəzi ərazilərdə lazım ola bilər). Ünvan və avadanlıq uyğunluğu yoxlanmalıdır.",
+    "callback": "Ünvanınızda TV qoşulmasını yoxlatmaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_070",
+    "topic": "TV və digər xidmətlər",
+    "question": "Telefoniya xidmətiniz varmı?",
+    "shortLabel": "",
+    "variants": [
+      "ofise telefon",
+      "voip xidmeti"
+    ],
+    "answer": "Bəli, internet üzərindən telefoniya xidməti təqdim edirik. Xidmətin ev, yoxsa biznes üçün lazım olduğunu qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı qiyməti və qoşulma şərtlərini izah etmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/xidmetlerimiz/telefoniya",
+    "linkLabel": "Telefoniya",
+    "related": []
+  },
+  {
+    "id": "CL_071",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Salam.",
+    "shortLabel": "",
+    "variants": [
+      "salam necesiz",
+      "hello",
+      "sabahiniz xeyir",
+      "axsaminiz xeyir",
+      "hi"
+    ],
+    "answer": "Salam! Cityline üzrə necə kömək edə bilərəm: qoşulma, tarif, kampaniya, ödəniş, yoxsa texniki problem?",
+    "callback": "",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "Tariflər",
+      "Qoşulmaq istəyirəm",
+      "İnternet işləmir",
+      "Ödəniş",
+      "Kampaniyalar",
+      "Geri zəng"
+    ]
+  },
+  {
+    "id": "CL_072",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Siz botsunuz?",
+    "shortLabel": "",
+    "variants": [
+      "insansan",
+      "ai ile danisiram"
+    ],
+    "answer": "Bəli, mən Cityline-ın virtual köməkçisiyəm. Xidmətlər barədə məlumat verə və uyğun əlaqə kanalını göstərə bilərəm.",
+    "callback": "",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_073",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Operator istəyirəm.",
+    "shortLabel": "Geri zəng",
+    "variants": [
+      "adamla danisim",
+      "canli destek",
+      "operator",
+      "operatora qos",
+      "insanla danismaq"
+    ],
+    "answer": "Əlbəttə, çağrı mərkəzimizdən geri zəng istəyə bilərsiniz.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı müraciətinizi dinləmək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_074",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Xidmətdən narazıyam.",
+    "shortLabel": "",
+    "variants": [
+      "bezdim sizden",
+      "pis isleyir",
+      "sikayet",
+      "sikayet etmek isteyirem"
+    ],
+    "answer": "Yaşadığınız çətinliyi başa düşürəm. Zəhmət olmasa, problemin nə olduğunu və nə vaxt başladığını qısa yazın.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı şikayətinizi araşdırmaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_075",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Ofis və əlaqə məlumatlarınız nədir?",
+    "shortLabel": "",
+    "variants": [
+      "ofis hardadi",
+      "gece size zeng olar",
+      "telefon nomreniz",
+      "elaqe",
+      "unvaniniz haradadir",
+      "ofis unvani",
+      "is saatlari",
+      "whatsapp"
+    ],
+    "answer": "Əlaqə: 012 310 00 66 / 077 410 00 66. Saytda 7/24 dəstək qeyd olunur. Ofis: C. Məmmədquluzadə küçəsi, ev 85, məhəllə 254A. Gəliş saatını əvvəlcədən dəqiqləşdirin.",
+    "callback": "Çağrı mərkəzindən geri zəng almaq istəyirsinizsə, zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "/elaqe",
+    "linkLabel": "Əlaqə",
+    "related": []
+  },
+  {
+    "id": "CL_076",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Rusca və ya ingiliscə yaza bilərəm?",
+    "shortLabel": "",
+    "variants": [
+      "mojno po russki",
+      "can you help in English"
+    ],
+    "answer": "Hazırda yalnız Azərbaycan dilində cavab verirəm. Rus və ya ingilis dilində dəstək üçün çağrı mərkəzimizə zəng edə bilərsiniz.",
+    "callback": "",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_077",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Müraciətimin vəziyyəti nədir?",
+    "shortLabel": "",
+    "variants": [
+      "usta gelmeyib",
+      "sikayetim ne oldu"
+    ],
+    "answer": "",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı müraciətin vəziyyətini yoxlamaq üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  },
+  {
+    "id": "CL_078",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Məndə də eyni problem var.",
+    "shortLabel": "",
+    "variants": [
+      "he o",
+      "yene ele oldu"
+    ],
+    "answer": "Hansı problemi nəzərdə tutursunuz: internetin açılmaması, zəif sürət, ödəniş, yoxsa TV?",
+    "callback": "",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "İnternet işləmir",
+      "Zəif sürət",
+      "Ödəniş",
+      "TV"
+    ]
+  },
+  {
+    "id": "CL_079",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Əlaqəsiz mövzuda sual.",
+    "shortLabel": "",
+    "variants": [
+      "hava necedir",
+      "mene resept yaz"
+    ],
+    "answer": "Mən Cityline xidmətləri üzrə kömək edirəm. İnternet, TV, kampaniyalar və ya hesabınızla bağlı sualınız varsa, yaza bilərsiniz.",
+    "callback": "",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": [
+      "Tariflər",
+      "Qoşulmaq istəyirəm",
+      "İnternet işləmir",
+      "Ödəniş",
+      "Kampaniyalar",
+      "Geri zəng"
+    ]
+  },
+  {
+    "id": "CL_080",
+    "topic": "Sərbəst söhbət və müraciətlər",
+    "question": "Cavabı dəqiq bilinməyən sual.",
+    "shortLabel": "",
+    "variants": [
+      "sizin daxili qayda nedir",
+      "buna eminsiniz"
+    ],
+    "answer": "Bu məsələni çağrı mərkəzimiz dəqiqləşdirə bilər. Sualınızı qısa qeyd edin.",
+    "callback": "Zəhmət olmasa, adınızı və əlaqə nömrənizi yazın. Çağrı mərkəzimizin əməkdaşı sizə dəqiq məlumat vermək üçün sizinlə əlaqə saxlayacaq.",
+    "needsAddress": false,
+    "linkPath": "",
+    "linkLabel": "",
+    "related": []
+  }
+]
