@@ -153,23 +153,6 @@ export function TariffCards({
                     </label>
                   ))}
                 </div>
-                <div
-                  className="cl-plan-price"
-                  aria-live="polite"
-                  aria-atomic="true"
-                >
-                  {current ? (
-                    <>
-                      <strong>{formatTariffPrice(current.amountMinor)}</strong>{" "}
-                      <span>₼ / ayda</span>
-                    </>
-                  ) : (
-                    "Qiymət mövcud deyil"
-                  )}
-                </div>
-                <a className="cl-plan-join" href={"/" + locale + "/elaqe"}>
-                  İndi qoşul <span aria-hidden="true">↗</span>
-                </a>
                 <label className="cl-compare">
                   <input
                     type="checkbox"
@@ -191,6 +174,21 @@ export function TariffCards({
                   <small className="cl-condition">{base.condition}</small>
                 ) : null}
                 {note ? <p className="cl-card-note">{note}</p> : null}
+                <a
+                  className="cl-plan-price"
+                  href={"/" + locale + "/elaqe"}
+                  aria-live="polite"
+                  aria-atomic="true"
+                >
+                  {current ? (
+                    <>
+                      <strong>{formatTariffPrice(current.amountMinor)}</strong>{" "}
+                      <span>₼ / ayda</span>
+                    </>
+                  ) : (
+                    "Qiymət mövcud deyil"
+                  )}
+                </a>
               </article>
             );
           })}
@@ -205,9 +203,8 @@ export function TariffCards({
                 Qiymət <strong>Fərdi hesablanır</strong>
               </div>
             </div>
-            <div className="cl-plan-price">Fərdi təklif</div>
-            <a className="cl-plan-join" href={"/" + locale + "/biznes"}>
-              Təklif al <span aria-hidden="true">↗</span>
+            <a className="cl-plan-price" href={"/" + locale + "/biznes"}>
+              Fərdi təklif
             </a>
           </article>
         </div>

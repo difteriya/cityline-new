@@ -11,7 +11,7 @@
   --lime: #c9ec87;
   --ink: #17352e;
   --muted: #64736d;
-  --paper: #f7f9f5;
+  --paper: #f1edec;
   --line: #dce3db;
   --radius: 20px;
   font-family: Manrope, Arial, Helvetica, sans-serif;
@@ -816,7 +816,8 @@ footer {
   letter-spacing: 0;
   margin-bottom: 23px;
 }
-.footer-grid > div > a:not(.brand) {
+.footer-grid > div > a:not(.brand),
+.footer-grid > div > .cl-unavailable-link {
   display: block;
   font-size: 13px;
   margin-bottom: 13px;

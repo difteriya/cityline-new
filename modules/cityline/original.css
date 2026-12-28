@@ -669,7 +669,9 @@
   max-width: none !important;
 }
 .cl-plan-price {
+  display: block;
   margin-top: auto;
+  text-decoration: none;
   min-height: 49px;
   text-align: center;
   padding: 9px 12px;
@@ -679,6 +681,13 @@
   font-weight: 600;
   color: #111;
   line-height: 1.5;
+}
+.cl-plan > :has(+ .cl-plan-price) {
+  margin-bottom: 18px;
+}
+.cl-plan-price:hover,
+.cl-plan-price:focus-visible {
+  background: #7ab52f;
 }
 .cl-plan-price strong {
   font-size: 22px;
